@@ -1,0 +1,43 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Model weights (download via: python scripts/download_models.py)
+models/
+
+# Dataset videos (see README.md for dataset instructions)
+data/*.mp4
+data/*.avi
+data/*.mkv
+data/*.mov
+
+# Temporary & OS files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Generated run & experiment output directories
+out/
+out_baseline/
+out_opt*/
+out_skip*/
+out_threads*/
+out_final_*/
+out_crash*/
+out_bench*/
+# All generated execution outputs
+out_*/
+
+# SQLite temporary files
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Private biometric sample outputs
+sample_output/
