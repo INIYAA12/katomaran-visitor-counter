@@ -203,4 +203,12 @@ DEMO_SCRIPT.md            Short demo walkthrough script (3–4 minutes)
 - `w600k_mbf.onnx` (InsightFace `buffalo_s`): InsightFace pretrained models are available for **non-commercial research purposes only**. See https://github.com/deepinsight/insightface#license.
 - `yolov8n-face.onnx`: YOLOv8-face by derronqi (https://github.com/derronqi/yolov8-face), **GPL-3.0**, built on Ultralytics YOLOv8 (**AGPL-3.0**). ONNX export from https://github.com/hpc203/yolov8-face-landmarks-opencv-dnn.
 
+## Project Demo
+
+Watch the complete demonstration of the optimized visitor
+counting pipeline, performance evaluation, crash recovery
+mechanism, and analytics dashboard.
+
+[Watch the Demo Video on YouTube](https://youtu.be/b888b_xVPBc)
+
 This project is a part of a hackathon run by https://katomaran.com
