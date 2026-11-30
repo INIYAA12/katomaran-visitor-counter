@@ -110,7 +110,7 @@ python eval.py --source data/record_20250620_190324.mp4 --config config.json --o
 An optional, dependency-free, **localhost-only** (`127.0.0.1`) dashboard (`dashboard.py`) reads `visitors.db` (read-only URI mode), `events.jsonl`, `metrics.json`, `scorecard.json`, and saved benchmark artifacts without interfering with `run.py` or `eval.py`:
 
 ```bash
-python dashboard.py --out sample_output --port 8501
+python dashboard.py --out out_eval --port 8501
 ```
 Open `http://127.0.0.1:8501` in your browser. Features:
 - Unique visitors, total entries/exits, and event-derived current occupancy.
@@ -181,7 +181,7 @@ scripts/download_models.py ONNX weight downloader & SHA-256 verifier
 vcount/                   Core pipeline, detector, recognizer, tracker, store, dashboard loader
 tests/test_vcount.py      Focused pytest unit & integration suite
 benchmarks/               Saved baseline, final, crash, and experiment scorecard JSON files (no biometric data)
-sample_output/            Verified sample outputs (DB, logs, crops, metrics, scorecard)
+sample_output/    Validated sample metrics and scorecard
 RESULTS.md                Complete benchmark scorecards & experiment log
 DEMO_SCRIPT.md            Short demo walkthrough script (3–4 minutes)
 ```
@@ -197,6 +197,29 @@ DEMO_SCRIPT.md            Short demo walkthrough script (3–4 minutes)
 - **Privacy Notice**: `sample_output/` contains face crops (`logs/entries/`, `logs/exits/`) and 512-D facial embeddings (`visitors.db`) from sample footage. Do **not** publish identifiable biometric data or footage to public repositories or public web services without permission; keep `dashboard.py` bound to `127.0.0.1` and exclude `sample_output/` before pushing publicly if dataset privacy requires it.
 
 ---
+## Model Weights and Sample Output Availability
+
+The original YOLOv8n-face and ArcFace ONNX model weights
+remain unchanged. Download the original weights using:
+
+`python scripts/download_models.py`
+
+### Validated Sample Output
+
+| Validation | Result |
+|---|---|
+| Total events | 6 |
+| Unique visitors | 3 |
+| Entry crops | 3 |
+| Exit crops | 3 |
+| Output integrity errors | 0 |
+
+Sample performance metrics and scorecards are included
+in `sample_output/`.
+
+Complete logs, facial crops and database records are
+available for authorized review and are excluded from
+the public repository to protect biometric privacy.
 
 ## Model Licenses
 
